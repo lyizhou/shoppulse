@@ -249,8 +249,20 @@ h1 .grad {
   margin-top: 28px;
 }
 
+.hero-fallback {
+  margin: 14px 0 0;
+  font-size: 13.5px;
+  color: var(--ink-2);
+}
+
+.hero-fallback a {
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .hero-note {
-  margin-top: 16px;
+  margin-top: 10px;
   font-size: 12.5px;
   color: var(--muted);
 }
@@ -618,6 +630,56 @@ section {
   color: var(--muted);
 }
 
+/* chrome / brave zip install */
+.install-chrome {
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+  scroll-margin-top: 68px;
+}
+
+.step-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.step-num {
+  display: inline-grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  margin-bottom: 4px;
+  border-radius: 9px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.step-card code {
+  padding: 2px 6px;
+  border-radius: 6px;
+  background: #f2f4fb;
+  border: 1px solid var(--line);
+  color: var(--ink);
+  font-size: 12.5px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+.install-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.install-meta {
+  margin: 14px 0 0;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+
 /* faq */
 .faq {
   display: grid;
@@ -684,10 +746,29 @@ section {
   color: rgba(255, 255, 255, 0.82);
 }
 
+.cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px;
+}
+
 .cta-band .btn {
   border-color: transparent;
   background: #fff;
   color: #14162b;
+}
+
+.cta-sublink {
+  font-size: 14px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.92);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.cta-sublink:hover {
+  color: #fff;
 }
 
 /* footer */

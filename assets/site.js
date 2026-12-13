@@ -2,7 +2,11 @@
   var config = window.SHOPPULSE || {};
 
   document.querySelectorAll('[data-store-link]').forEach(function (node) {
-    if (config.storeUrl && config.storeUrl !== '#') node.setAttribute('href', config.storeUrl);
+    if (config.storeUrl && config.storeUrl !== '#') {
+      node.setAttribute('href', config.storeUrl);
+      node.setAttribute('target', '_blank');
+      node.setAttribute('rel', 'noopener noreferrer');
+    }
   });
 
   document.querySelectorAll('[data-checkout]').forEach(function (node) {
@@ -10,6 +14,8 @@
     var url = plan === 'lifetime' ? config.checkoutLifetimeUrl : plan === 'monthly' ? config.checkoutMonthlyUrl : '';
     if (url) {
       node.setAttribute('href', url);
+      node.setAttribute('target', '_blank');
+      node.setAttribute('rel', 'noopener noreferrer');
     } else {
       node.setAttribute('href', '#pricing');
     }
